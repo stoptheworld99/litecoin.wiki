@@ -9,8 +9,11 @@
 ![](https://github.com/stoptheworld99/litecoin/blob/master/step3.png)
 
 4. 디버그창이 팝업으로 뜨며, 하단 명령어 입력 란에 아래와 같이 입력후 엔터를 누릅니다.
+![](https://github.com/stoptheworld99/litecoin/blob/master/step5.png)
+
 ```
 validateaddress 복사한주소
 ```
-![](https://github.com/stoptheworld99/litecoin/blob/master/step4.png)
+
 5. 나온 결과값을 복사하여 전달 부탁드립니다.
+
